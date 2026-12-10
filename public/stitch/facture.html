@@ -1,0 +1,164 @@
+<!DOCTYPE html><html lang="fr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Facture A4 — Trame</title>
+
+
+  <link rel="stylesheet" href="/stitch/documents.css">
+</head>
+<body class="bg-surface text-on-surface font-body antialiased m-0 p-0">
+  <article class="w-[794px] min-h-[1123px] bg-surface flex flex-col justify-between">
+    <div>
+      <!-- Bandeau bleu nuit compact et signé -->
+      <header class="bg-on-surface text-surface px-10 py-7 flex items-center justify-between">
+        <div class="flex items-center gap-3.5">
+          <svg width="32" height="32" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+            <path d="M4 4H20V9H9V20H4V4Z" fill="#FFFFFF"></path>
+            <path d="M24 24H8V19H19V8H24V24Z" fill="#2454D1"></path>
+          </svg>
+          <div>
+            <span class="font-headline text-headline-md tracking-tight block leading-none">TRAME</span>
+            <span class="text-label-sm text-outline-variant block mt-1">Architecture &amp; Maîtrise d&#39;œuvre · Lomé, Togo</span>
+          </div>
+        </div>
+
+        <div class="text-right">
+          <h1 class="font-headline text-headline-lg tracking-wide uppercase leading-none">FACTURE</h1>
+          <span class="font-mono text-mono-sm text-outline-variant block mt-1.5">Réf. FAC-2026-041</span>
+        </div>
+      </header>
+
+      <!-- Filet bleu d'action -->
+      <div class="h-1 bg-primary w-full"></div>
+
+      <!-- Corps de la facture -->
+      <div class="px-10 py-8 flex flex-col gap-7">
+        <!-- Mention BROUILLON — DOCUMENT NON FISCAL -->
+        <div class="flex items-center justify-between border border-warning bg-warning-container text-on-warning-container rounded px-4 py-2">
+          <span class="font-mono text-mono-sm font-medium tracking-wide">BROUILLON — DOCUMENT NON FISCAL</span>
+          <span class="text-label-sm tabular-nums">Établi le 05 déc. 2026</span>
+        </div>
+
+        <!-- Bloc destinataire et détails en colonnes -->
+        <section class="grid grid-cols-12 gap-6 pb-6 border-b border-outline">
+          <div class="col-span-4 flex flex-col gap-1">
+            <span class="text-label-sm text-on-surface-variant uppercase tracking-wider">Émetteur</span>
+            <span class="text-label-lg text-on-surface font-medium mt-1">Trame · Espace de démonstration</span>
+            <span class="text-body-sm text-on-surface-variant">Lomé, Togo</span>
+            <span class="text-body-sm text-on-surface-variant">Coordonnées fiscales de démonstration</span>
+            <span class="text-body-sm text-on-surface-variant">contact@example.test</span>
+          </div>
+
+          <div class="col-span-4 flex flex-col gap-1">
+            <span class="text-label-sm text-on-surface-variant uppercase tracking-wider">Destinataire</span>
+            <span class="text-label-lg text-on-surface font-medium mt-1">Famille Lawson</span>
+            <span class="text-body-sm text-on-surface-variant">Maître d&#39;ouvrage · Villa Agbalépédogan</span>
+            <span class="text-body-sm text-on-surface-variant">Quartier Agbalépédogan, Lomé</span>
+            <span class="text-body-sm text-on-surface-variant">Contact de démonstration</span>
+          </div>
+
+          <div class="col-span-4 bg-surface-container-low border border-outline rounded p-3.5 flex flex-col gap-1.5 text-body-sm">
+            <div class="flex justify-between"><span class="text-on-surface-variant">Situation</span><span class="text-on-surface font-medium">N° 04 / 06</span></div>
+            <div class="flex justify-between"><span class="text-on-surface-variant">Date d&#39;émission</span><span class="text-on-surface tabular-nums">05/12/2026</span></div>
+            <div class="flex justify-between"><span class="text-on-surface-variant">Échéance</span><span class="text-error font-medium tabular-nums">15/12/2026</span></div>
+            <div class="flex justify-between"><span class="text-on-surface-variant">Devise</span><span class="text-on-surface font-mono text-mono-sm">FCFA (XOF)</span></div>
+          </div>
+        </section>
+
+        <!-- Grand tableau des prestations -->
+        <section class="border border-outline rounded overflow-hidden">
+          <table class="w-full text-left border-collapse">
+            <thead class="bg-primary-container text-on-surface border-b border-outline">
+              <tr>
+                <th class="px-4 py-3 text-label-md">Désignation des prestations</th>
+                <th class="px-4 py-3 text-right text-label-md">Avanc.</th>
+                <th class="px-4 py-3 text-right text-label-md">Montant marché</th>
+                <th class="px-4 py-3 text-right text-label-md">Montant situation HT</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-outline text-body-sm">
+              <tr>
+                <td class="px-4 py-3.5">
+                  <span class="text-label-lg text-on-surface block">Lot 02 · Solde coffrage &amp; coulage plancher haut RDC</span>
+                  <span class="text-body-sm text-on-surface-variant">Réception ferraillage et béton dosé à 350 kg/m³</span>
+                </td>
+                <td class="px-4 py-3.5 text-right tabular-nums">100 %</td>
+                <td class="px-4 py-3.5 text-right tabular-nums text-on-surface-variant">19 800 000 FCFA</td>
+                <td class="px-4 py-3.5 text-right tabular-nums font-medium">3 250 000 FCFA</td>
+              </tr>
+              <tr>
+                <td class="px-4 py-3.5">
+                  <span class="text-label-lg text-on-surface block">Lot 03 · Maçonnerie &amp; Élévation R+1</span>
+                  <span class="text-body-sm text-on-surface-variant">Agglos creux 15×20×40, poteaux, linteaux et chaînages</span>
+                </td>
+                <td class="px-4 py-3.5 text-right tabular-nums">75 %</td>
+                <td class="px-4 py-3.5 text-right tabular-nums text-on-surface-variant">24 500 000 FCFA</td>
+                <td class="px-4 py-3.5 text-right tabular-nums font-medium">7 300 847 FCFA</td>
+              </tr>
+              <tr>
+                <td class="px-4 py-3.5">
+                  <span class="text-label-lg text-on-surface block">Lot 04 · Électricité &amp; Plomberie encastrée</span>
+                  <span class="text-body-sm text-on-surface-variant">Fourreaux ICTA, saignées, évacuations PVC Ø100</span>
+                </td>
+                <td class="px-4 py-3.5 text-right tabular-nums">30 %</td>
+                <td class="px-4 py-3.5 text-right tabular-nums text-on-surface-variant">14 000 000 FCFA</td>
+                <td class="px-4 py-3.5 text-right tabular-nums font-medium">4 200 000 FCFA</td>
+              </tr>
+              <tr>
+                <td class="px-4 py-3.5">
+                  <span class="text-label-lg text-on-surface block">Mission maîtrise d&#39;œuvre &amp; suivi de chantier</span>
+                  <span class="text-body-sm text-on-surface-variant">Visites hebdomadaires, essais laboratoire et comptes rendus</span>
+                </td>
+                <td class="px-4 py-3.5 text-right tabular-nums">68 %</td>
+                <td class="px-4 py-3.5 text-right tabular-nums text-on-surface-variant">4 250 000 FCFA</td>
+                <td class="px-4 py-3.5 text-right tabular-nums font-medium">884 746 FCFA</td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+
+        <!-- Totaux alignés à droite + Encadré bleu profond -->
+        <section class="grid grid-cols-12 gap-6 items-start">
+          <div class="col-span-6 text-body-sm text-on-surface-variant flex flex-col gap-1.5">
+            <span class="text-label-md text-on-surface">Modalités de règlement</span>
+            <p>Mode de règlement de démonstration :<br><span class="font-mono text-mono-sm text-on-surface">Virement bancaire</span></p>
+            <p>Paiement partiel déjà enregistré le 07 déc. 2026.</p>
+          </div>
+
+          <div class="col-span-6 flex flex-col gap-2 text-body-sm">
+            <div class="flex justify-between py-1">
+              <span class="text-on-surface-variant">Sous-total HT</span>
+              <span class="tabular-nums text-on-surface">15 635 593 FCFA</span>
+            </div>
+            <div class="flex justify-between py-1">
+              <span class="text-on-surface-variant">TVA (18 %)</span>
+              <span class="tabular-nums text-on-surface">2 814 407 FCFA</span>
+            </div>
+            <div class="flex justify-between py-1 border-t border-outline font-medium">
+              <span class="text-on-surface">Total TTC</span>
+              <span class="tabular-nums text-on-surface">18 450 000 FCFA</span>
+            </div>
+            <div class="flex justify-between py-1 text-success">
+              <span>Acompte reçu (07/12/2026)</span>
+              <span class="tabular-nums">- 12 000 000 FCFA</span>
+            </div>
+
+            <!-- Montant dû dans un encadré bleu profond -->
+            <div class="mt-2 bg-on-surface text-surface rounded px-4 py-3 flex items-center justify-between">
+              <span class="text-label-md uppercase tracking-wider">Montant net dû</span>
+              <span class="font-headline text-headline-md tabular-nums">6 450 000 FCFA</span>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <!-- Pied de page avec folio -->
+    <footer class="px-10 py-5 border-t border-outline flex items-center justify-between text-label-sm text-on-surface-variant">
+      <span>Trame · Espace de démonstration · Lomé — BROUILLON NON FISCAL</span>
+      <span class="font-mono text-mono-sm">Folio 01 / 01</span>
+    </footer>
+  </article>
+
+
+</body></html>
